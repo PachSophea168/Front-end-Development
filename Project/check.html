@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check</title>
+    <style>
+        body{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 2em;
+        }
+        #mySubmit{
+            font-size: 1em;
+        }
+    </style>
+</head>
+<body>
+    <input type="checkbox" id="checkBoxBtn">
+    <label for="checkBoxBtn">Subscrib</label><br><br>
+
+    <input type="radio" id="vasaBtn" name="Card">
+    <label for="vasaBtn">Visa</label>
+    <input type="radio" id="masterCardBtn" name="Card">
+    <label for="masterCardBtn">MasterCard</label>
+    <input type="radio" id="paypalBtn" name="Card">
+    <label for="paypalBtn">Paypal</label><br><br>
+
+    <button type="submit" id="mySubmit">Submit</button><br><br>
+
+    <p id="subResult"></p><br><br>
+    <p id="paymentResult"></p>
+
+    <script src="/javaScripts/check.js"></script>
+</body>
+</html>

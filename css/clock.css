@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    background-image: url(https://static.vecteezy.com/system/resources/previews/049/855/259/non_2x/nature-background-high-resolution-wallpaper-for-a-serene-and-stunning-view-photo.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+#clock-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;  
+}
+#clock{
+    font-size: 100px;
+    font-family: monospace;
+    text-align: center;
+    font-weight: bold;
+    color: white;
+}

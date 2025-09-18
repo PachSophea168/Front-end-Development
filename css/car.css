@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: aliceblue;
+}
+.car{
+    max-width: 400px;
+    height: 150px;
+    background-color: gold;
+    margin-top: 100px;
+    border-radius: 40px 40px 20px 20px;
+    .windows{
+        width: 400px;
+        height: 50px;
+        display: flex;
+        .w-left{
+            width: 199px;
+            height: 50px;
+            background-color: black;
+            border-radius: 40px 10px 0 0;
+        }
+        .w-right{
+            width: 199px;
+            height: 50px;
+            background-color: black;
+            margin-left: 2px;
+            border-radius: 10px 40px 0 0;
+        }
+    }
+    .doors{
+        max-width: 400px;
+        height: 80px;
+        display: flex;
+        .d-left{
+            width: 199px;
+            height: 80px;
+            background-color: gray;
+            #lock1{
+                width: 40px;
+                background-color: aqua;
+                height: 10px;
+                margin-top: 50px;
+                margin-right: 130px;
+                border-radius: 5px 5px 0px 5px;
+                #l-1{
+                    width: 40px;
+                    height: 3px;
+                    background-color: black;
+                    border-radius: 90px 90px 0 0;
+                    margin-top: 7px;
+                }
+            }
+        }
+        .d-right{
+            width: 199px;
+            height: 80px;
+            margin-left: 2px;
+            background-color: gray;
+            #lock2{
+                width: 40px;
+                background-color: aqua;
+                height: 10px;
+                margin-top: 50px;
+                margin-right: 130px;
+                border-radius: 5px 5px 0 5px;
+                #l-2{
+                    width: 40px;
+                    height: 3px;
+                    background-color: black;
+                    border-radius: 90px 90px 0 0;
+                    margin-top: 7px;
+                }
+            }
+        }
+    }
+    .tires{
+        max-width: 400px;
+        height: 20px;
+        display: flex;
+        .t-left{
+            width: 50px;
+            height: 50px;
+            background-color: black;
+            border-radius: 60px;
+            margin-left: 50px;
+        }
+        .t-right{
+            width: 50px;
+            height: 50px;
+            background-color: black;
+            border-radius: 60px;
+            margin-left: 200px;
+        }
+    }
+}

@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(to right, #f0f0f0, #fff);
+}
+
+header {
+  background: white;
+  padding: 20px 0;
+  border-bottom: 4px solid #ff00cc;
+}
+
+h1 {
+  font-weight: bold;
+  color: #8e24aa;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #8e24aa;
+}
+
+#main {
+  padding: 60px 30px;
+}
+
+#Designing {
+  font-size: 64px;
+  font-weight: bold;
+  color: #333;
+}
+
+#Extraordinary {
+  font-size: 64px;
+  font-weight: bold;
+  background: gold;
+  display: inline-block;
+  padding: 5px 15px;
+  border-radius: 12px;
+  color: #000;
+}
+
+#paragraph {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #555;
+}
+
+#Contact {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 30px;
+  transition: background 0.3s;
+}
+
+#Contact:hover {
+  background-color: #66bb6a;
+}
+
+#paragraph1 {
+  font-size: 18px;
+  color: #333;
+  font-weight: 500;
+}
+
+.stat-box {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+footer {
+  padding: 40px 20px;
+}
+
+.image-section img {
+  width: 100%;
+  max-width: 500px;
+}

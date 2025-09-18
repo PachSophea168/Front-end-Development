@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculate 1</title>
+</head>
+<style>
+    body{
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-color: white;
+    }
+    #Calculate{
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background-color: rgb(84, 83, 83);
+        border-radius: 15px;
+        max-width: 500px;
+        overflow: hidden;
+        background-color: greenyellow;
+    }
+    #display{
+        width: 100%;
+        padding: 20px;
+        font-size: 5rem;
+        border: none;
+        text-align: left;
+        background-color: gray;
+        color: white;
+        background-color: blueviolet;
+    }
+    #key{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        padding: 25px;
+        gap: 10px;
+    }
+    button{
+        font-size: 30px;
+        border-radius: 10px;
+        border: none;
+        width: 100px;
+        height: 100px;
+        background-color: hsl(0, 0%, 50%);
+    }
+    button:hover{
+        background-color: hsl(0, 0%, 65%);
+    }
+    button:active{
+        background-color: hsl(0, 0%, 85%);
+    }
+    .operators{
+        background-color: hsl(39, 100%, 50%);
+    }
+    .operators:hover{
+        background-color: hsl(39, 100%, 60%);
+    }
+    .operators:active{
+        background-color: hsl(39, 100%, 80%);
+    }
+</style>
+<body>
+    <nav>
+        <div id="Calculate">
+            <input id="display" readonly>
+            <div id="key">
+                <button onclick="appendDisplay('+')" class="operators">+</button>
+                <button onclick="appendDisplay('7')">7</button>
+                <button onclick="appendDisplay('8')">8</button>
+                <button onclick="appendDisplay('9')">9</button>
+                <button onclick="appendDisplay('-')" class="operators">-</button>
+                <button onclick="appendDisplay('4')">4</button>
+                <button onclick="appendDisplay('5')">5</button>
+                <button onclick="appendDisplay('6')">6</button>
+                <button onclick="appendDisplay('*')" class="operators">*</button>
+                <button onclick="appendDisplay('3')">3</button>
+                <button onclick="appendDisplay('2')">2</button>
+                <button onclick="appendDisplay('1')">1</button>
+                <button onclick="appendDisplay('/')" class="operators">/</button>
+                <button onclick="appendDisplay('0')">0</button>
+                <button onclick="appendDisplay('.')">.</button>
+                <button onclick="calculate('=')">=</button>
+                <button onclick="clearDisplay('c')" class="operators">C</button>
+            </div>
+        </div>
+    </nav>
+    <script src="/javaScripts/Calculate1.js"></script>
+</body>
+</html>

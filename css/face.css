@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: lightblue;
+}
+.container{
+    margin-top: 100px;
+}
+.face{
+    max-width: 600px;
+    height: 500px;
+    background-color: bisque;
+    border-radius: 300px 300px 30px 40px;
+    .hair{
+        max-width: 600px;
+        height: 200px;
+        background-color: black;
+        border-radius: 300px 300px 0px 0px;
+    }
+    .eyebrow{
+        max-width: 600px;
+        height: 50px;
+        display: flex;
+        #eyebrow-left{
+            width: 100px;
+            height: 20px;
+            background-color: black;
+            margin-left: 100px;
+            margin-top: 20px;
+            border-radius: 0px 30px 0px 0px;
+        }
+        #eyebrow-right{
+            width: 100px;
+            height: 20px;
+            background-color: black;
+            margin-left: 200px;
+            margin-top: 20px;
+            border-radius: 30px 0px 0px 0px;
+        }
+    }
+    .eyes{
+        max-width: 600px;
+        height: 50px;
+        display: flex;
+        #eye-left{
+            width: 70px;
+            height: 40px;
+            background-color: white;
+            margin-left: 110px;
+            border-radius: 100px;
+        }
+        #eye-right{
+            width: 70px;
+            height: 40px;
+            background-color: white;
+            margin-left: 235px;
+            border-radius: 100px;
+        }
+        #dot{
+            width: 5px;
+            height: 5px;
+            background-color: black;
+            margin-top: 19px;
+            border-radius: 10px;
+        }
+    }
+    .nose{
+        width: 150px;
+        height: 100px;
+        background-color: white;
+        border-radius: 70px 70px 0px 0px;
+        margin-top: 70px;
+    }
+}

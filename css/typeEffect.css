@@ -1,0 +1,26 @@
+    body {
+      background-color: black;
+      color: aqua;
+      font-family: 'Courier New', monospace;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .typewriter {
+      font-size: 24px;
+      border-right: 3px solid aqua;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+
+    @keyframes blink {
+      0%, 100% { border-color: aqua; }
+      50% { border-color: transparent; }
+    }
+
+    .typewriter {
+      animation: blink 0.8s infinite;
+    }
